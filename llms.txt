@@ -24,11 +24,11 @@ Zobaerio Technologies is the technology brand founded by MD Zobaer Hasan in Satk
 - AnyEngine — https://zobaerio.github.io/Anyengine/ — Engineering tools hub: 16 engineering tools in one place, built for a client.
 - easylog — Interactive Hero — https://zobaerio.github.io/easylog/ — Animated canvas-forest hero for a concept data brand, built from an uberdesigner template prompt.
 - Cell.core — WebGL Hero — https://zobaerio.github.io/cell-core/ — WebGL2 sphere-flow hero for a concept genetics brand, built from an uberdesigner template prompt.
-- Smart Khulna — City services web app for Khulna, Bangladesh.
-- ACAD — CAD application build under an original brand.
-- LittleVerse — Kids' learning web app: play, explore and grow.
-- Smart Living USA — US home and lifestyle Facebook media brand.
-- USA Business Demo Websites — 10 niche demo websites for US local businesses (roofing, house cleaning, lawn care, barber shop, auto detailing, wedding cakes, landscaping, mower repair).
+- Smart Khulna — https://github.com/zobaerio/smart-khulna — City services web app for Khulna, Bangladesh.
+- ACAD — https://github.com/zobaerio/ACAD — CAD application build under an original brand.
+- LittleVerse — https://muse.ai/s/littleverse-play-explore-grow-mxm7hxssxmcnc4/S81GjJ0VlCwcJba7w0N1bNotLje4VdELDR_UskLao3U — Kids' learning web app: play, explore and grow.
+- Smart Living USA — https://www.facebook.com/profile.php?id=1419892434542830 — US home and lifestyle Facebook media brand.
+- USA Business Demo Websites — Example live demo: https://muse.ai/s/tony-s-mowers-sales-repair-dc01424a-fxs7hxaxlkixtxd7/SY9TU-wNXFnYVO5ZdvehwI36tWfzrhpe2hA050R3KXM — 10 niche demo websites for US local businesses (roofing, house cleaning, lawn care, barber shop, auto detailing, wedding cakes, landscaping, mower repair).
 - Civil and 3D work: 5-Story Residential Building design; Residential Floor Plans in AutoCAD; Modern Villa 3D visualization in SketchUp; house design and floor plan client work.
 
 ## Services
