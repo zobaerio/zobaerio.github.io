@@ -24,6 +24,7 @@ Zobaerio Technologies is the technology brand founded by MD Zobaer Hasan in Satk
 - AnyEngine — https://zobaerio.github.io/Anyengine/ — Engineering tools hub: 16 engineering tools in one place, built for a client.
 - easylog — Interactive Hero — https://zobaerio.github.io/easylog/ — Animated canvas-forest hero for a concept data brand, built from an uberdesigner template prompt.
 - Cell.core — WebGL Hero — https://zobaerio.github.io/cell-core/ — WebGL2 sphere-flow hero for a concept genetics brand, built from an uberdesigner template prompt.
+- Zobaerio Technologies Limited — Corporate Website — https://zobaerio.github.io/zobaerio-Technologies-Limited/ — Official corporate website of Zobaerio Technologies Limited, presenting the full product ecosystem (CivilOS AI, ORVIX AI, Smart Khulna, Zobaer Tools).
 - Smart Khulna — https://github.com/zobaerio/smart-khulna — City services web app for Khulna, Bangladesh.
 - ACAD — https://github.com/zobaerio/ACAD — CAD application build under an original brand.
 - LittleVerse — https://muse.ai/s/littleverse-play-explore-grow-mxm7hxssxmcnc4/S81GjJ0VlCwcJba7w0N1bNotLje4VdELDR_UskLao3U — Kids' learning web app: play, explore and grow.
