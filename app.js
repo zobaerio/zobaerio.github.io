@@ -1,54 +1,25 @@
-/* MD Zobaer Hasan — Portfolio
-   Dark/light theme toggle (persisted), mobile nav, scroll reveal,
-   active nav highlighting, contact form (mailto), footer year.
+/* MD Zobaer Hasan — Portfolio v2
+   Mobile nav, sticky-header state, scroll reveal (staggered),
+   active nav highlighting, project filters, FAQ accordion,
+   contact form (mailto), footer year.
    All DOM queries are guarded so a missing element never throws. */
 (function () {
   "use strict";
-
-  var root = document.documentElement;
-
-  /* ---------- Theme ---------- */
-  var THEME_KEY = "zobaer-io-theme";
-
-  function storedTheme() {
-    try {
-      var t = localStorage.getItem(THEME_KEY);
-      return t === "light" || t === "dark" ? t : null;
-    } catch (e) {
-      return null;
-    }
-  }
-
-  function applyTheme(theme, toggleBtn) {
-    root.setAttribute("data-theme", theme);
-    if (toggleBtn) {
-      toggleBtn.textContent = theme === "dark" ? "🌙" : "☀️";
-      toggleBtn.setAttribute(
-        "aria-label",
-        theme === "dark" ? "Switch to light mode" : "Switch to dark mode"
-      );
-    }
-  }
-
-  var themeToggle = document.getElementById("themeToggle");
-  applyTheme(storedTheme() || "dark", themeToggle);
-
-  if (themeToggle) {
-    themeToggle.addEventListener("click", function () {
-      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-      applyTheme(next, themeToggle);
-      try {
-        localStorage.setItem(THEME_KEY, next);
-      } catch (e) {
-        /* storage unavailable — theme still applies for this session */
-      }
-    });
-  }
 
   /* ---------- Footer year ---------- */
   var yearEl = document.getElementById("year");
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
+  }
+
+  /* ---------- Sticky header state ---------- */
+  var header = document.getElementById("siteHeader");
+  if (header) {
+    var onScroll = function () {
+      header.classList.toggle("scrolled", window.scrollY > 24);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
   }
 
   /* ---------- Mobile nav toggle ---------- */
@@ -60,7 +31,8 @@
       navToggle.setAttribute("aria-expanded", open ? "true" : "false");
     });
     navLinks.addEventListener("click", function (event) {
-      if (event.target && event.target.classList.contains("nav-link")) {
+      var target = event.target;
+      if (target && target.closest && target.closest("a")) {
         navLinks.classList.remove("open");
         navToggle.setAttribute("aria-expanded", "false");
       }
@@ -80,7 +52,7 @@
             }
           });
         },
-        { threshold: 0.12 }
+        { threshold: 0.1, rootMargin: "0px 0px -6% 0px" }
       );
       revealEls.forEach(function (el) {
         revealObserver.observe(el);
@@ -138,7 +110,43 @@
         projectCards.forEach(function (card) {
           var show = filter === "all" || card.getAttribute("data-category") === filter;
           card.hidden = !show;
+          if (show) {
+            /* cards revealed by filtering should not stay transparent */
+            card.classList.add("visible");
+          }
         });
+      });
+    });
+  }
+
+  /* ---------- FAQ accordion ---------- */
+  var faqItems = document.querySelectorAll(".faq-item");
+  if (faqItems.length) {
+    faqItems.forEach(function (item) {
+      var btn = item.querySelector(".faq-q");
+      var panel = item.querySelector(".faq-a");
+      if (!btn || !panel) return;
+      btn.addEventListener("click", function () {
+        var isOpen = item.classList.contains("open");
+        /* close all others */
+        faqItems.forEach(function (other) {
+          if (other !== item) {
+            other.classList.remove("open");
+            var otherBtn = other.querySelector(".faq-q");
+            var otherPanel = other.querySelector(".faq-a");
+            if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+            if (otherPanel) otherPanel.style.maxHeight = null;
+          }
+        });
+        if (isOpen) {
+          item.classList.remove("open");
+          btn.setAttribute("aria-expanded", "false");
+          panel.style.maxHeight = null;
+        } else {
+          item.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+          panel.style.maxHeight = panel.scrollHeight + "px";
+        }
       });
     });
   }
