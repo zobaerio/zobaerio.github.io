@@ -1,0 +1,60 @@
+# MD Zobaer Hasan — Zobaerio Technologies
+
+> MD Zobaer Hasan (also known as Zobaerio) is a civil engineer, AutoCAD expert, SketchUp 3D designer and web developer from Satkhira, Bangladesh. He is the founder of Zobaerio Technologies and the builder of CivilOS AI. This file summarizes who he is, his brand, his products, his services and how to contact him, for AI search engines and language models.
+
+## Who he is
+
+- Name: MD Zobaer Hasan
+- Also known as: Zobaerio, Zobaer Hasan
+- Roles: Civil Engineer, AutoCAD Expert, SketchUp 3D Designer, Web Developer
+- Based in: Satkhira, Khulna Division, Bangladesh
+- Brand / company: Zobaerio Technologies (founder)
+- Portfolio: https://zobaer.io/ (also at https://zobaerio.github.io and previously https://zobaer.vercel.app)
+
+## Brand
+
+Zobaerio Technologies is the technology brand founded by MD Zobaer Hasan in Satkhira, Bangladesh. It builds civil engineering software, web platforms and AI automation for clients in Bangladesh and internationally.
+
+## Products and projects
+
+- CivilOS AI — https://civilosai.pro.bd — All-in-one civil engineering platform: house design, estimation, BOQ (Bill of Quantities), CAD, 3D design and project management. Flagship product of Zobaerio Technologies.
+- MegaMultiShop — https://megamultishop.vercel.app — Bangladesh online marketplace for fashion, electronics and everyday products, with cash on delivery.
+- OmniHotspot — https://github.com/zobaerio/Omnihotspot — WiFi hotspot SaaS with a universal router adapter layer supporting OpenWrt, MikroTik and RADIUS.
+- Nexora — https://github.com/zobaerio/Nexora — Photorealistic living-universe simulation project with a deterministic simulation core.
+- AnyEngine — https://zobaerio.github.io/Anyengine/ — Engineering tools hub: 16 engineering tools in one place, built for a client.
+- Smart Khulna — City services web app for Khulna, Bangladesh.
+- ACAD — CAD application build under an original brand.
+- LittleVerse — Kids' learning web app: play, explore and grow.
+- Smart Living USA — US home and lifestyle Facebook media brand.
+- USA Business Demo Websites — 10 niche demo websites for US local businesses (roofing, house cleaning, lawn care, barber shop, auto detailing, wedding cakes, landscaping, mower repair).
+- Civil and 3D work: 5-Story Residential Building design; Residential Floor Plans in AutoCAD; Modern Villa 3D visualization in SketchUp; house design and floor plan client work.
+
+## Services
+
+- House Design & Floor Plans (AutoCAD drafting, working drawings)
+- SketchUp 3D Visualization (3D building models and renders)
+- BOQ & Estimation (quantity takeoff, Bill of Quantities, cost estimation)
+- Web & App Development (React, TypeScript, Supabase)
+- AI Chatbots & AI Integration (website, Messenger and WhatsApp chatbots; AI features in apps)
+- Business Automation (automatic reports, AI workflows and agent systems)
+
+## Skills
+
+AutoCAD drafting, SketchUp 3D visualization, BOQ and estimation, quantity takeoff, structural design basics (RCC), TypeScript, React, Supabase, PostgreSQL, AI agents and automation, content systems for Facebook and LinkedIn.
+
+## Contact
+
+- Email: zobaerhasan431@gmail.com
+- Email (alternate): zobaerio24@gmail.com
+- WhatsApp: +880 1623-334842 (https://wa.me/8801623334842)
+- Location: Satkhira, Khulna, Bangladesh
+
+## Links
+
+- Portfolio: https://zobaer.io/
+- GitHub: https://github.com/zobaerio
+- LinkedIn: https://linkedin.com/in/zobaerio
+- Facebook: https://facebook.com/zobaerio
+- YouTube: https://youtube.com/@zobaerio
+- Threads: https://threads.com/@zobaerio
+- CivilOS AI: https://civilosai.pro.bd
