@@ -20,6 +20,7 @@ Zobaerio Technologies is the technology brand founded by MD Zobaer Hasan in Satk
 - CivilOS AI — https://civilosai.pro.bd — All-in-one civil engineering platform: house design, estimation, BOQ (Bill of Quantities), CAD, 3D design and project management. Flagship product of Zobaerio Technologies.
 - MegaMultiShop — https://megamultishop.vercel.app — Bangladesh online marketplace for fashion, electronics and everyday products, with cash on delivery.
 - NovaMart Global — https://novamart-global.vercel.app — International dropshipping store: 123 trending products across 13 categories, animated storefront, cart and checkout with card and bank-transfer payment, and a demo admin panel with order list.
+- HarvestMap — public site launching soon (planned address: https://harvestmap.vercel.app) — Canadian farm-food directory for Ontario: farmers' markets, farm stands and shops, U-Pick and CSA farms; 69 verified listings across 48 towns and cities, with search, category and region filters, map browse, and claim, add-a-farm and featured-listing (CAD $79/year) requests for businesses.
 - OmniHotspot — https://github.com/zobaerio/Omnihotspot — WiFi hotspot SaaS with a universal router adapter layer supporting OpenWrt, MikroTik and RADIUS.
 - Nexora — https://github.com/zobaerio/Nexora — Photorealistic living-universe simulation project with a deterministic simulation core.
 - AnyEngine — https://zobaerio.github.io/Anyengine/ — Engineering tools hub: 16 engineering tools in one place, built for a client.
